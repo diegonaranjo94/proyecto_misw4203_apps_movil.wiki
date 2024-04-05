@@ -1,10 +1,10 @@
 ## Información del equipo
-| Integrante            | Correo                         | Rol              |
-|-----------------------|--------------------------------|------------------|
-| Diego Naranjo         | da.naranjo10@uniandes.edu.co   | Representante PO |
-| Juan Pablo Rodríguez  | jp.rodriguez22@uniandes.edu.co | Scrum Master     |
-| Simón Buriticá        | s.buritica@uniandes.edu.co     | Desarrollador    |
-| Jhonn Calderón        | js.calderonb12@uniandes.edu.co | Desarrollador    |
+| Integrante            | Correo                         |
+|-----------------------|--------------------------------|
+| Diego Naranjo         | da.naranjo10@uniandes.edu.co   |
+| Juan Pablo Rodríguez  | jp.rodriguez22@uniandes.edu.co |
+| Simón Buriticá        | s.buritica@uniandes.edu.co     |
+| Jhonn Calderón        | js.calderonb12@uniandes.edu.co |
 
 ---
 
