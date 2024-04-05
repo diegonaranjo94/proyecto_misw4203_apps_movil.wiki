@@ -25,7 +25,3 @@
 | 4.    | Se acordará siempre entregar las actividades según los tiempos correspondientes para cada una y completar en su totalidad o cerca de esta.                                                                                |
 | 5.    | Hacer entregas a mitad de cada sprint para poder obtener  del trabajo desarrollado y corregirlo para la entrega definitiva del sprint.                                                                                    |
 
-
-| HU | Link |
-|----|------|
-| HU001 | [HU01 - hola mundo](https://github.com/users/OrangeScript/projects/2/views/1?pane=issue&itemId=58746572)
