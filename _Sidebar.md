@@ -1,5 +1,6 @@
 ### Inception
 * [Backlog](Backlog)
+* [Diseño](https://www.figma.com/file/ccoVjGodLwHAOhVlm1RNHt/Proyecto_misw4203?type=design&node-id=16%3A277&mode=design&t=HDQvhgXV5HXywaIq-1)
 
 ### Sprint 1
 
