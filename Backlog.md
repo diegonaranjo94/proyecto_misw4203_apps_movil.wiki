@@ -1,7 +1,3 @@
-## Wiki
-
-[Wiki Vinilos](https://github.com/OrangeScript/proyecto_misw4203/wiki)
-
 ## Backlog
 _El detalle de las tareas las puede encontrar ingresando al ID de la respectiva historia de usuario_
 
@@ -15,8 +11,3 @@ _El detalle de las tareas las puede encontrar ingresando al ID de la respectiva 
 | [HU06](HU06) | Consultar la información detallada de un coleccionista | Como usuario vistiante quiero ver el detalle de un coleccionista para conocer sus gustos musicales           | 13     |
 | [HU07](HU07) | Crear un álbum                                         | Como coleccionista quiero agregar un álbum al listado                                                        | 8      |
 | [HU08](HU08) | Asociar tracks a un álbum                              | Como coleccionista quiero agregar tracks a un álbum para actualizar el catálogo                              | 8      |
-
-
-## Diseño de UI y UX
-
-[Diseño Vinilos](https://www.figma.com/file/ccoVjGodLwHAOhVlm1RNHt/Proyecto_misw4203?type=design&node-id=16%3A277&mode=design&t=HDQvhgXV5HXywaIq-1)
