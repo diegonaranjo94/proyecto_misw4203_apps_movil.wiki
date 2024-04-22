@@ -3,7 +3,7 @@
 * [Diseño](https://www.figma.com/file/ccoVjGodLwHAOhVlm1RNHt/Proyecto_misw4203?type=design&node-id=16%3A277&mode=design&t=HDQvhgXV5HXywaIq-1)
 
 ### Sprint 1
-
+* [Estrategia de pruebas](https://github.com/OrangeScript/proyecto_misw4203/blob/65559857b6aefa7dd8a15da803ba2fb468f654b0/Docs/Estrategia%20de%20pruebas%20-%20Sprint%201.pdf)
 ### Sprint 2
 
 ### Sprint 3
