@@ -4,6 +4,7 @@
 
 ### Sprint 1
 * [Estrategia de pruebas](https://github.com/OrangeScript/proyecto_misw4203/blob/65559857b6aefa7dd8a15da803ba2fb468f654b0/Docs/Estrategia%20de%20pruebas%20-%20Sprint%201.pdf)
+* [Documento de arquitectura](https://github.com/OrangeScript/proyecto_misw4203/blob/210a70543d75b5af597ca31b32f492c0e0456741/Docs/Documento%20de%20arquitectura%20-%20Sprint%201.pdf)
 ### Sprint 2
 
 ### Sprint 3
