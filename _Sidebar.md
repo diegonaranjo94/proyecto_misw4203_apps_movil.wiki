@@ -7,6 +7,7 @@
 * [Documento de arquitectura](https://github.com/OrangeScript/proyecto_misw4203/blob/e8f4d0b9b9d12a77b8583dd2ab89454a75df3996/Docs/Documento%20de%20arquitectura%20-%20Sprint%201.pdf)
 * [Inventario de pruebas manuales](https://github.com/OrangeScript/proyecto_misw4203/blob/main/Docs/inventario-pruebas-exploratorias%20-%20Sprint%201.pdf)
 ### Sprint 2
+* [Resultado estrategia de pruebas](Resultado-estrategia-de-pruebas)
 
 ### Sprint 3
 
