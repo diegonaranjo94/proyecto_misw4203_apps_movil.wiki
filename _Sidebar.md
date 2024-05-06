@@ -10,7 +10,8 @@
 
 ### Sprint 2
 * [Burndown Chart Sprint 1](https://github.com/OrangeScript/proyecto_misw4203/blob/1140df3f66b7a894b78f44b2c80f3126a55ddabf/Docs/Burndown%20Chart%20S1.png)
-
+* [Estrategia de pruebas](https://github.com/OrangeScript/proyecto_misw4203/blob/b4798570d3213e9b688e43330a5fa5b535c465fb/Docs/Estrategia%20de%20pruebas%20-%20Sprint%202.pdf)
+* [Documento de arquitectura](https://github.com/OrangeScript/proyecto_misw4203/blob/b4798570d3213e9b688e43330a5fa5b535c465fb/Docs/Documento%20de%20arquitectura%20-%20Sprint%202.pdf)
 
 ### Sprint 3
 
