@@ -1,0 +1,7 @@
+En cuánto a los resultados obtenidos, a partir de la [estrategia de pruebas](https://github.com/OrangeScript/proyecto_misw4203/blob/main/Docs/Estrategia%20de%20pruebas%20-%20Sprint%202.pdf), se encontró 1 incidente asociado a la visualización de los detalles de los coleccionistas. Este incidente fue hallado como parte del conjunto de [pruebas exploratorias](https://github.com/OrangeScript/proyecto_misw4203/blob/main/Docs/inventario-pruebas-exploratorias%20-%20Sprint%202.pdf).
+
+| Issue ID |                                  Título                                 |
+|:--------:|:-----------------------------------------------------------------------:|
+| [113](https://github.com/OrangeScript/proyecto_misw4203/issues/113)       | Al ver el detalle de coleccionista se ven más coleccionistas de los deseados |
+
+Por parte de las pruebas E2E construidas en Espresso, se validó la adecuada operación de la aplicación al confirmar la adecuada creación de los objetos. No se encontraron defectos durante la ejecución de estas pruebas. Finalmente se realizaron las pruebas de perfilamiento de la aplicación donde se encontró que el principal foco de consumo de recursos de la aplicación es el listado de artistas por una cuestión del manejo del caché.
