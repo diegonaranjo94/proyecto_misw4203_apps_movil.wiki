@@ -14,6 +14,7 @@
 * [Documento de arquitectura](https://github.com/OrangeScript/proyecto_misw4203/blob/main/Docs/Documento%20de%20arquitectura%20-%20Sprint%202.pdf)
 * [Pruebas de perfilamiento](https://github.com/OrangeScript/proyecto_misw4203/blob/05ec3ec6c9705a97c5ff5d8e0ba62f9e7bcf84b3/Docs/Sprint%202%20-%20Pruebas%20de%20perfilamiento.pdf)
 * [Inventario de pruebas manuales](https://github.com/OrangeScript/proyecto_misw4203/blob/main/Docs/inventario-pruebas-exploratorias%20-%20Sprint%202.pdf)
+* [Resultado estrategia de pruebas](Resultado-estrategia-de-pruebas-sprint-2)
 
 ### Sprint 3
 
