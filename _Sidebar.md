@@ -29,3 +29,4 @@
 * [Reunión W5](https://youtu.be/Y-ZMv_6lDts)
 * [Reunión W6](https://youtu.be/PwETARA-eYY)
 * [Reunión W7](https://youtu.be/-TFlF0io3rE)
+* [Reunión W8](https://youtu.be/8RPM8jL9bIY)
