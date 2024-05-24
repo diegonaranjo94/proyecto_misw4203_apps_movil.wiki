@@ -18,8 +18,8 @@
 * [Micro-optimizaciones](Micro-optimizaciones-sprint-2)
 
 ### Sprint 3
-* [Documento de arquitectura](https://github.com/OrangeScript/proyecto_misw4203/blob/f2b89638fc4da58037e7c29d520e187d6cf7d921/Docs/Documento%20de%20arquitectura%20-%20Sprint%203.pdf)
-* [Estrategia de pruebas](https://github.com/OrangeScript/proyecto_misw4203/blob/f2b89638fc4da58037e7c29d520e187d6cf7d921/Docs/Estrategia%20de%20pruebas%20-%20Sprint%203.pdf)
+* [Documento de arquitectura](https://github.com/OrangeScript/proyecto_misw4203/blob/main/Docs/Documento%20de%20arquitectura%20-%20Sprint%203.pdf)
+* [Estrategia de pruebas](https://github.com/OrangeScript/proyecto_misw4203/blob/main/Docs/Estrategia%20de%20pruebas%20-%20Sprint%203.pdf)
 
 ### Reuniones
 * [Reunión W1](https://github.com/OrangeScript/proyecto_misw4203/blob/92e1ddf451089f4f880e86e754e04aa17c74c06e/Docs/Acta%20reunion%20W1.pdf)<br>
