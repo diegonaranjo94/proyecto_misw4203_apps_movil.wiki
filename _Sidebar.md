@@ -21,7 +21,7 @@
 * [Documento de arquitectura](https://github.com/OrangeScript/proyecto_misw4203/blob/main/Docs/Documento%20de%20arquitectura%20-%20Sprint%203.pdf)
 * [Estrategia de pruebas](https://github.com/OrangeScript/proyecto_misw4203/blob/main/Docs/Estrategia%20de%20pruebas%20-%20Sprint%203.pdf)
 * [Prueba de accesibilidad](https://github.com/OrangeScript/proyecto_misw4203/blob/2d73d85e11495c627151ce2b76340724a37bbfac/Docs/Sprint%203%20-%20Pruebas%20de%20accesibilidad.pdf)
-* [Inventario de pruebas manuales]()
+* [Inventario de pruebas manuales](https://github.com/OrangeScript/proyecto_misw4203/blob/main/Docs/inventario-pruebas-exploratorias%20-%20Sprint%203.pdf)
 * [Resultado estrategia de pruebas](Resultado-estrategia-de-pruebas-sprint-3)
 
 ### Reuniones
