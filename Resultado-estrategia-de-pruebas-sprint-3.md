@@ -1,0 +1,7 @@
+En cuánto a los resultados obtenidos, a partir de la [estrategia de pruebas](https://github.com/OrangeScript/proyecto_misw4203/blob/main/Docs/Estrategia%20de%20pruebas%20-%20Sprint%203.pdf), se encontró 1 incidente asociado a la navegación en la aplicación, encontrado a partir de la exploración automática llevada a cabo en esta iteración como parte de la estrategia mencionada.
+
+| Issue ID |                                  Título                                 |
+|:--------:|:-----------------------------------------------------------------------:|
+| [135](https://github.com/OrangeScript/proyecto_misw4203/issues/135)       | Problema de navegación en exploración automática |
+
+Por parte de las pruebas E2E construidas en Espresso, se validó la adecuada operación de la aplicación al confirmar la adecuada creación de los objetos. No se encontraron defectos durante la ejecución de estas pruebas. Finalmente se realizaron las [pruebas de accesibilidad](https://github.com/OrangeScript/proyecto_misw4203/blob/2d73d85e11495c627151ce2b76340724a37bbfac/Docs/Sprint%203%20-%20Pruebas%20de%20accesibilidad.pdf) de la app en las que se encontraron problemas principalmente relacionados con el contraste de la aplicación, que no cumplía con los estándares mínimos recomendados, y con la falta de descripciones textuales para las imágenes. Estos problemas de accesibilidad, junto con los demás detectados durante las pruebas, han sido corregidos.
