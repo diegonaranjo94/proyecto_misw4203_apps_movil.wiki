@@ -1,0 +1,7 @@
+Para optimizar el consumo de memoria, se implementó un sistema de caché. Esta estrategia permite almacenar temporalmente datos que se acceden con frecuencia. Al hacerlo, se evita la necesidad de volver a cargar estos datos repetidamente desde recursos externos, reduciendo así la carga en la memoria y mejorando el rendimiento general de la aplicación.
+
+En cuanto a la prevención de ANRs, se adoptadó el uso de corrutinas. Estas corrutinas, permiten ejecutar tareas de forma asíncrona y no bloqueante. De esta manera, se evita que la interfaz de usuario se congele mientras se realizan operaciones intensivas en la CPU, lo que garantiza una experiencia fluida y receptiva para el usuario, incluso durante operaciones complejas.
+
+Además, se ha realizado test de accesibilidad, para identificar y abordar posibles barreras que pudieran dificultar el acceso a la aplicación para usuarios con discapacidades visuales o motoras. Se han aplicado las sugerencias obtenidas de estas pruebas para mejorar la accesibilidad en todos los aspectos.
+
+Al integrar estas prácticas de desarrollo, no solo se ha logrado un mejor rendimiento y eficiencia en la aplicación, sino que también se ha asegurado que sea accesible para todos los usuarios.
